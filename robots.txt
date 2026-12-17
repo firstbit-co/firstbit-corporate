@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://firstbit-co.github.io/firstbit-corporate/sitemap.xml
+Sitemap: https://firstbit-inc.com/sitemap.xml
